@@ -45,7 +45,7 @@ The detailed prompt does not invent testimonials, prices, guarantees, performanc
 
 ## Related collections
 
-See the [Prompt Collections index](https://github.com/RugerDiv/prompt-collections) for software, academic-writing, productivity, and chess prompts.
+See the [Prompt Collections index](https://github.com/RugerDiv/prompt-collections) for software, academic-writing, and productivity prompts.
 
 ## License
 
