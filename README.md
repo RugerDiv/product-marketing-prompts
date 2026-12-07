@@ -2,6 +2,8 @@
 
 Prompts for developing a short product-video ad from a verified product brief. The collection includes a source prompt and a detailed, fact-checked storyboard prompt.
 
+![How to use a prompt: get the collection, open a full Markdown prompt, add the requested context, and verify the response](docs/images/how-to-use.svg)
+
 ## Prompt catalog
 
 | Prompt | Use it for |
@@ -27,6 +29,8 @@ git pull origin main
 ```
 
 Without Git, open this repository on GitHub and choose **Code > Download ZIP**.
+
+On Windows, run Git commands in PowerShell or the VS Code integrated terminal; in VS Code, open the cloned `product-marketing-prompts` folder with **File > Open Folder**. On Android with Termux, install Git with `pkg update` and `pkg install git`, then run the same clone and update commands from the Termux shell. These Markdown prompts do not install or render a video.
 
 ### Use a prompt
 
